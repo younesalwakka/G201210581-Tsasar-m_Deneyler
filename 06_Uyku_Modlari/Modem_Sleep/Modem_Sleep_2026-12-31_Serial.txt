@@ -1,0 +1,111 @@
+WiFi Connected!
+ESP8266 IP: 172.20.10.7
+Sleep Mode: MODEM_SLEEP
+MQTT Connected!
+Starting RTT Test...
+Message: 1 | RTT: 2781 ms
+Message: 2 | RTT: 87 ms
+Message: 3 | RTT: 82 ms
+Message: 4 | RTT: 77 ms
+Message: 5 | RTT: 87 ms
+Message: 6 | RTT: 102 ms
+Message: 7 | RTT: 98 ms
+Message: 8 | RTT: 1410 ms
+Message: 9 | RTT: 298 ms
+Message: 10 | RTT: 593 ms
+Message: 11 | RTT: 88 ms
+Message: 12 | RTT: 77 ms
+Message: 13 | RTT: 67 ms
+Message: 14 | RTT: 153 ms
+Message: 15 | RTT: 93 ms
+Message: 16 | RTT: 117 ms
+Message: 17 | RTT: 132 ms
+Message: 18 | RTT: 98 ms
+Message: 19 | RTT: 98 ms
+Message: 20 | RTT: 1255 ms
+Message: 21 | RTT: 93 ms
+Message: 22 | RTT: 82 ms
+Message: 23 | RTT: 88 ms
+Message: 24 | RTT: 117 ms
+Message: 25 | RTT: 93 ms
+Message: 26 | RTT: 92 ms
+Message: 27 | RTT: 102 ms
+Message: 28 | RTT: 82 ms
+Message: 29 | RTT: 108 ms
+Message: 30 | RTT: 98 ms
+Message: 31 | RTT: 214 ms
+Message: 32 | RTT: 112 ms
+Message: 33 | RTT: 113 ms
+Message: 34 | RTT: 98 ms
+Message: 35 | RTT: 111 ms
+Message: 36 | RTT: 83 ms
+Message: 37 | RTT: 138 ms
+Message: 38 | RTT: 82 ms
+Message: 39 | RTT: 67 ms
+Message: 40 | RTT: 466 ms
+Message: 41 | RTT: 92 ms
+Message: 42 | RTT: 106 ms
+Message: 43 | RTT: 102 ms
+Message: 44 | RTT: 128 ms
+Message: 45 | RTT: 148 ms
+Message: 46 | RTT: 148 ms
+Message: 47 | RTT: 78 ms
+Message: 48 | RTT: 91 ms
+Message: 49 | RTT: 77 ms
+Message: 50 | RTT: 82 ms
+Message: 51 | RTT: 83 ms
+Message: 52 | RTT: 749 ms
+Message: 53 | RTT: 204 ms
+Message: 54 | RTT: 93 ms
+Message: 55 | RTT: 164 ms
+Message: 56 | RTT: 103 ms
+Message: 57 | RTT: 153 ms
+Message: 58 | RTT: 108 ms
+Message: 59 | RTT: 147 ms
+Message: 60 | RTT: 183 ms
+Message: 61 | RTT: 87 ms
+Message: 62 | RTT: 78 ms
+Message: 63 | RTT: 72 ms
+Message: 64 | RTT: 67 ms
+Message: 65 | RTT: 118 ms
+Message: 66 | RTT: 118 ms
+Message: 67 | RTT: 99 ms
+Message: 68 | RTT: 107 ms
+Message: 69 | RTT: 143 ms
+Message: 70 | RTT: 112 ms
+Message: 71 | RTT: 118 ms
+Message: 72 | RTT: 93 ms
+Message: 73 | RTT: 98 ms
+Message: 74 | RTT: 98 ms
+Message: 75 | RTT: 154 ms
+Message: 76 | RTT: 88 ms
+Message: 77 | RTT: 128 ms
+Message: 78 | RTT: 154 ms
+Message: 79 | RTT: 88 ms
+Message: 80 | RTT: 122 ms
+Message: 81 | RTT: 128 ms
+Message: 82 | RTT: 113 ms
+Message: 83 | RTT: 103 ms
+Message: 84 | RTT: 134 ms
+Message: 85 | RTT: 67 ms
+Message: 86 | RTT: 77 ms
+Message: 87 | RTT: 108 ms
+Message: 88 | RTT: 72 ms
+Message: 89 | RTT: 124 ms
+Message: 90 | RTT: 183 ms
+Message: 91 | RTT: 158 ms
+Message: 92 | RTT: 134 ms
+Message: 93 | RTT: 118 ms
+Message: 94 | RTT: 103 ms
+Message: 95 | RTT: 108 ms
+Message: 96 | RTT: 98 ms
+Message: 97 | RTT: 78 ms
+Message: 98 | RTT: 92 ms
+Message: 99 | RTT: 92 ms
+Message: 100 | RTT: 112 ms
+===== RESULTS =====
+Messages Attempted: 100
+Replies Received: 100
+Average RTT: 176.15 ms
+Minimum RTT: 67 ms
+Maximum RTT: 2781 ms

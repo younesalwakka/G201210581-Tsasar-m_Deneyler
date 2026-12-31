@@ -1,0 +1,40 @@
+No Sleep RTT Deneyi
+
+Bu deneyde ESP8266 NodeMCU kullanılarak
+MQTT QoS 0 üzerinden RTT ölçümü yapıldı.
+
+ESP8266, bilgisayarda çalışan Mosquitto Broker
+ve Python echo uygulaması ile haberleşti.
+
+Uyku modu WIFI_NONE_SLEEP olarak ayarlandı.
+Her mesaj için RTT değeri millis() ile ölçüldü.
+
+Önceki Deney:
+Messages Attempted: 100
+Replies Received: 100
+Average RTT: 219.90 ms
+Minimum RTT: 57 ms
+Maximum RTT: 2679 ms
+
+31.12.2026 - Tekrar Deneyi:
+Messages Attempted: 100
+Replies Received: 100
+Average RTT: 165.63 ms
+Minimum RTT: 67 ms
+Maximum RTT: 2137 ms
+
+Tekrar deneyinde 100 mesajın bütün RTT
+değerleri kaydedildi.
+
+Ham çıktılar:
+No_Sleep_2026-12-31_Serial.txt
+
+RTT ölçümleri:
+No_Sleep_2026-12-31_RTT.csv
+
+Not: Tekrar deneyi iPhone Hotspot kullanılarak
+yapıldı. Önceki ve yeni deneylerin sonuçları
+ayrı tutulmuştur.
+
+Bu deneyde elektrik akımı veya enerji
+tüketimi ölçülmedi. Sadece RTT ölçüldü.

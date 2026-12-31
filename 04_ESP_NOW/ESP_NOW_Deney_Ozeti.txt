@@ -1,0 +1,43 @@
+ESP-NOW RTT Deneyi
+
+Bu deneyde iki ESP8266 NodeMCU kartı kullanıldı.
+Bir kart Sender, diğer kart Receiver olarak çalıştı.
+
+Sender kartı mesaj gönderdi. Receiver kartı gelen
+mesajın numarasını tekrar Sender kartına gönderdi.
+Sender, mesajın gönderilmesi ile cevabın alınması
+arasındaki süreyi (RTT) millis() ile ölçtü.
+
+Önceki Deney:
+Messages Attempted: 100
+Replies Received: 100
+Average RTT: 1.67 ms
+Minimum RTT: 0 ms
+Maximum RTT: 21 ms
+
+30.12.2026 - Tekrar Deneyi:
+Eksik olan RTT değerlerini kaydetmek için deney
+tekrar yapıldı.
+
+Messages Attempted: 100
+Replies Received: 100
+Average RTT: 3.44 ms
+Minimum RTT: 0 ms
+Maximum RTT: 28 ms
+
+Tekrar deneyinde 100 mesajın tamamına cevap alındı.
+
+Ham çıktılar:
+ESP_NOW_Rerun_2026-12-30_Sender.txt
+ESP_NOW_Rerun_2026-12-30_Receiver.txt
+
+RTT ölçümleri:
+ESP_NOW_Rerun_2026-12-30_RTT.csv
+
+Not: Önceki deney ile tekrar deneyinin sonuçları
+ayrı tutulmuştur. ESP-NOW haberleşmesi Wi-Fi
+Hotspot veya MQTT Broker kullanılmadan yapıldı.
+
+RTT değeri 0 ms çıktığında, bu gerçek gecikmenin
+sıfır olduğu anlamına gelmez. millis() fonksiyonunun
+ölçüm çözünürlüğünden kaynaklanabilir.

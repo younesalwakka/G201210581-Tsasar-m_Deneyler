@@ -1,0 +1,64 @@
+MQTT QoS 1 RTT Deneyi
+
+Bu deneyde ESP8266 NodeMCU ile bilgisayarda çalışan
+Mosquitto MQTT Broker ve Python echo uygulaması
+arasında haberleşme yapıldı.
+
+ESP8266, QoS 1 ile mesaj gönderdi. Python uygulaması
+gelen mesaja cevap verdi. Cevap süresi (RTT),
+millis() fonksiyonu ile ölçüldü.
+
+Başarılı Deney:
+Messages Attempted: 100
+Replies Received: 100
+Average RTT: 339.34 ms
+Minimum RTT: 105 ms
+Maximum RTT: 3085 ms
+
+Başarısız Deneme:
+Messages Attempted: 21
+Replies Received: 20
+Average RTT: 730.75 ms
+Minimum RTT: 102 ms
+Maximum RTT: 2387 ms
+
+Başarısız denemede MQTT bağlantısı kesildiği için
+test tamamlanamadı.
+
+Başarılı denemenin sonuçları
+MQTT_QoS1_Successful_Run.txt dosyasındadır.
+
+Başarısız denemenin sonuçları
+MQTT_QoS1_Failed_Run.txt dosyasındadır.
+
+Not: Başarılı deneyin 100 ayrı RTT ölçümünün tamamı
+kaydedilmemiştir. Bu dosyalarda yalnızca elimizde
+bulunan sonuçlar ve hata kayıtları paylaşılmıştır.
+
+30.12.2026 - Tekrar Deneyi
+
+Eksik olan RTT ölçümlerini tamamlamak için
+MQTT QoS 1 deneyi tekrar yapıldı.
+
+Bu deneyde ESP8266 NodeMCU ve bilgisayar,
+iPhone Hotspot ağına bağlandı.
+
+Deney Sonuçları:
+Messages Attempted: 100
+Replies Received: 100
+Average RTT: 469.83 ms
+Minimum RTT: 62 ms
+Maximum RTT: 1996 ms
+
+100 mesajın bütün RTT değerleri kaydedildi.
+
+Ham çıktılar:
+MQTT_QoS1_Rerun_2026-12-30_Serial.txt
+
+RTT ölçümleri:
+MQTT_QoS1_Rerun_2026-12-30_RTT.csv
+
+Not: Bu sonuçlar 30.12.2026 tarihinde yapılan
+tekrar deneyine aittir. Önceki deneyin ortalama
+RTT değeri 339.34 ms idi. İki deneyin sonuçları
+birbirinden ayrı tutulmuştur.

@@ -1,0 +1,33 @@
+Test 1 | HTTP: 200 | RTT: 2779 ms
+Test 2 | HTTP: 200 | RTT: 2867 ms
+Test 3 | HTTP: 200 | RTT: 36 ms
+Test 4 | HTTP: 200 | RTT: 72 ms
+Test 5 | HTTP: 200 | RTT: 50 ms
+Test 6 | HTTP: 200 | RTT: 32 ms
+Test 7 | HTTP: 200 | RTT: 63 ms
+Test 8 | HTTP: 200 | RTT: 412 ms
+Test 9 | HTTP: 200 | RTT: 81 ms
+Test 10 | HTTP: 200 | RTT: 2871 ms
+Test 11 | HTTP: 200 | RTT: 26 ms
+Test 12 | HTTP: 200 | RTT: 43 ms
+Test 13 | HTTP: 200 | RTT: 31 ms
+Test 14 | HTTP: 200 | RTT: 131 ms
+Test 15 | HTTP: 200 | RTT: 69 ms
+Test 16 | HTTP: 200 | RTT: 106 ms
+Test 17 | HTTP: 200 | RTT: 79 ms
+Test 18 | HTTP: 200 | RTT: 38 ms
+Test 19 | HTTP: 200 | RTT: 119 ms
+Test 20 | HTTP: 200 | RTT: 2790 ms
+Test 21 | HTTP: 200 | RTT: 55 ms
+Test 22 | HTTP: 200 | RTT: 106 ms
+Test 23 | HTTP: 200 | RTT: 98 ms
+Test 24 | HTTP: 200 | RTT: 3111 ms
+Test 25 | HTTP: 200 | RTT: 98 ms
+Test 26 | HTTP: 200 | RTT: 59 ms
+Test 27 | HTTP: 200 | RTT: 92 ms
+Test 28 | HTTP: 200 | RTT: 44 ms
+Test 29 | HTTP: 200 | RTT: 34 ms
+Test 30 | HTTP: 200 | RTT: 69 ms
+--------------------
+Successful requests: 30/30
+Average RTT: 548.70 ms

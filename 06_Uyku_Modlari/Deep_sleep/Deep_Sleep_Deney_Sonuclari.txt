@@ -1,0 +1,41 @@
+Deep Sleep Deneyi
+
+Deney Tarihi: 23.12.2026
+
+Bu deneyde ESP8266 NodeMCU kartının
+Deep Sleep modu test edildi.
+
+Kartın D0 (GPIO16) pini RST pinine bağlandı.
+Bu bağlantı sayesinde kart, uyku süresi
+bittikten sonra otomatik olarak uyandı.
+
+Uyku süresi 10 saniye olarak ayarlandı.
+
+Serial Monitor üzerinde birden fazla
+uyku ve uyanma döngüsü gözlemlendi.
+
+Kaydedilen Wi-Fi yeniden bağlanma süreleri:
+
+1. Ölçüm: 5232 ms
+2. Ölçüm: 5034 ms
+3. Ölçüm: 5232 ms
+
+Ortalama yeniden bağlanma süresi: 5166 ms
+
+Gözlemlenen Serial Monitor mesajları:
+
+Reset Reason: Deep-Sleep Wake
+WiFi Connected!
+Entering Deep Sleep for 10 seconds...
+
+Not: Yukarıdaki mesajlar gözlemlenen çıktı
+örnekleridir. Tam Serial Monitor kaydı
+mevcut değildir.
+
+Bu deneyde elektrik akımı veya enerji
+tüketimi ölçülmedi. Çünkü akım ölçümü
+için gerekli sensör bulunmuyordu.
+
+Deneyde Deep Sleep modundan otomatik
+uyanma ve Wi-Fi bağlantısının yeniden
+kurulması gözlemlendi.

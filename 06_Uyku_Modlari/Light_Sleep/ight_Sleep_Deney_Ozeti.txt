@@ -1,0 +1,73 @@
+Light Sleep RTT Deneyi
+
+Bu deneyde ESP8266 NodeMCU kullanılarak
+MQTT QoS 0 üzerinden RTT ölçümü yapıldı.
+
+ESP8266, bilgisayarda çalışan Mosquitto Broker
+ve Python echo uygulaması ile haberleşti.
+
+Uyku modu WIFI_LIGHT_SLEEP olarak ayarlandı.
+RTT değerleri millis() fonksiyonu ile ölçüldü.
+
+Önceki Deney (Başarılı):
+Messages Attempted: 100
+Replies Received: 100
+Average RTT: 100.34 ms
+Minimum RTT: 52 ms
+Maximum RTT: 229 ms
+
+31.12.2026 - Tekrar Denemeleri:
+
+1. Deneme:
+Messages Attempted: 39
+Replies Received: 36
+Average RTT: 108.33 ms
+Minimum RTT: 53 ms
+Maximum RTT: 400 ms
+
+2. Deneme:
+Messages Attempted: 17
+Replies Received: 14
+Average RTT: 78.36 ms
+Minimum RTT: 62 ms
+Maximum RTT: 94 ms
+
+3. Kaydedilen Deneme:
+Messages Attempted: 12
+Replies Received: 7
+Average RTT: 110.00 ms
+Minimum RTT: 77 ms
+Maximum RTT: 137 ms
+
+Bu denemede WIFI_LIGHT_SLEEP, 1 kullanıldı.
+
+4. Kaydedilen Deneme:
+Messages Attempted: 7
+Replies Received: 4
+Average RTT: 126.25 ms
+Minimum RTT: 102 ms
+Maximum RTT: 149 ms
+
+Son denemede WiFi Status: 3 ve
+MQTT Last Error: 0 değerleri görüldü.
+
+Tekrar denemelerinde MQTT bağlantısı kesildiği
+için 100 mesajlık test tamamlanamadı.
+
+Wi-Fi bağlı görünmesine rağmen MQTT bağlantısı
+koptu. Sorunun kesin nedeni belirlenemedi.
+
+Ham çıktılar:
+Light_Sleep_2026-12-31_Failed_Run.txt
+Light_Sleep_2026-12-31_Failed_Run_2.txt
+Light_Sleep_2026-12-31_Failed_Run_3.txt
+Light_Sleep_2026-12-31_Failed_Run_4.txt
+
+Not: Bu dosyada kayıtlı dört tekrar denemesi
+gösterilmiştir. Bunların dışında yapılan
+ve tam kaydı bulunmayan denemeler olabilir.
+
+Önceki başarılı deneyin sonuçları ile
+yeni başarısız denemeler ayrı tutulmuştur.
+
+Elektrik akımı veya enerji tüketimi ölçülmedi.

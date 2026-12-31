@@ -1,0 +1,27 @@
+Wi-Fi RSSI - Onceki Deney Sonuclari
+
+Deney Tarihi: 23.12.2026
+
+Bu deneyde ESP8266 NodeMCU kullanilarak
+Wi-Fi sinyal gucu farkli mesafelerde olculdu.
+
+Her mesafede 20 olcum yapildi.
+
+1 Metre:
+Average RSSI: -37.75 dBm
+Kaydedilen olcumler (14-20):
+-37, -37, -37, -36, -36, -36, -36
+
+3 Metre:
+Average RSSI: -46.75 dBm
+Kaydedilen olcumler (14-20):
+-46, -47, -48, -47, -47, -47, -46
+
+5 Metre:
+Average RSSI: -57.65 dBm
+Kaydedilen olcumler (16-20):
+-58, -58, -57, -58, -58
+
+Not: Bu dosyada onceki deneylerden kaydedilen
+sonuclar bulunmaktadir. Her mesafenin 20 ayri
+olcumunun tamami mevcut degildir.

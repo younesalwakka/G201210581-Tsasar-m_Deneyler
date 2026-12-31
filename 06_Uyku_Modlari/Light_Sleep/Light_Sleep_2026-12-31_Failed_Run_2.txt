@@ -1,0 +1,29 @@
+iFi Connected!
+ESP8266 IP: 172.20.10.7
+Sleep Mode: LIGHT_SLEEP
+MQTT Connected!
+Starting RTT Test...
+Message: 1 | RTT: 67 ms
+Message: 2 | RTT: 87 ms
+Message: 3 | RTT: 67 ms
+Message: 4 | RTT: 73 ms
+Message: 5 | RTT: 88 ms
+Message: 6 | RTT: 77 ms
+Message: 7 | RTT: 82 ms
+Message: 8 | RTT: 93 ms
+Message: 9 | RTT: 62 ms
+Message: 10 | RTT: 78 ms
+Message: 11 | RTT: 71 ms
+Message: 12 | RTT: 94 ms
+Message: 13 | RTT: 85 ms
+Message: 14 | RTT: 73 ms
+Message: 15 | TIMEOUT | Publish: OK
+Message: 16 | TIMEOUT | Publish: OK
+Message: 17 | TIMEOUT | Publish: OK
+MQTT Disconnected!
+===== RESULTS =====
+Messages Attempted: 17
+Replies Received: 14
+Average RTT: 78.36 ms
+Minimum RTT: 62 ms
+Maximum RTT: 94 ms

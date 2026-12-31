@@ -1,0 +1,51 @@
+WiFi Connected!
+ESP8266 IP: 172.20.10.7
+Sleep Mode: LIGHT_SLEEP
+MQTT Connected!
+Starting RTT Test...
+Message: 1 | RTT: 77 ms
+Message: 2 | RTT: 345 ms
+Message: 3 | RTT: 107 ms
+Message: 4 | RTT: 67 ms
+Message: 5 | RTT: 113 ms
+Message: 6 | RTT: 77 ms
+Message: 7 | RTT: 72 ms
+Message: 8 | RTT: 128 ms
+Message: 9 | RTT: 77 ms
+Message: 10 | RTT: 83 ms
+Message: 11 | RTT: 85 ms
+Message: 12 | RTT: 64 ms
+Message: 13 | RTT: 81 ms
+Message: 14 | RTT: 53 ms
+Message: 15 | RTT: 77 ms
+Message: 16 | RTT: 82 ms
+Message: 17 | RTT: 83 ms
+Message: 18 | RTT: 375 ms
+Message: 19 | RTT: 87 ms
+Message: 20 | RTT: 82 ms
+Message: 21 | RTT: 98 ms
+Message: 22 | RTT: 102 ms
+Message: 23 | RTT: 72 ms
+Message: 24 | RTT: 78 ms
+Message: 25 | RTT: 72 ms
+Message: 26 | RTT: 66 ms
+Message: 27 | RTT: 82 ms
+Message: 28 | RTT: 113 ms
+Message: 29 | RTT: 77 ms
+Message: 30 | RTT: 63 ms
+Message: 31 | RTT: 63 ms
+Message: 32 | RTT: 102 ms
+Message: 33 | RTT: 72 ms
+Message: 34 | RTT: 400 ms
+Message: 35 | RTT: 137 ms
+Message: 36 | RTT: 88 ms
+Message: 37 | TIMEOUT | Publish: OK
+Message: 38 | TIMEOUT | Publish: OK
+Message: 39 | TIMEOUT | Publish: OK
+MQTT Disconnected!
+===== RESULTS =====
+Messages Attempted: 39
+Replies Received: 36
+Average RTT: 108.33 ms
+Minimum RTT: 53 ms
+Maximum RTT: 400 ms

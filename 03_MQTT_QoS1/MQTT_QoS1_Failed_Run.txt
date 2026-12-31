@@ -1,0 +1,20 @@
+MQTT QoS 1 - Basarisiz RTT Denemesi
+
+Bu denemede ESP8266 ile MQTT QoS 1 RTT testi yapildi.
+Deney sirasinda MQTT baglantisi koptugu icin
+100 mesajlik test tamamlanamadi.
+
+===== RESULTS =====
+Messages Attempted: 21
+Replies Received: 20
+Average RTT: 730.75 ms
+Minimum RTT: 102 ms
+Maximum RTT: 2387 ms
+
+Kaydedilen hata mesajlari:
+Message: 21 | TIMEOUT | Publish: FAILED
+MQTT Disconnected!
+
+Not: Bu deneme basarisiz olarak kaydedilmistir.
+Sonuclar, 100 mesajin basariyla tamamlandigi
+diger MQTT QoS 1 deneyiyle karistirilmamistir.

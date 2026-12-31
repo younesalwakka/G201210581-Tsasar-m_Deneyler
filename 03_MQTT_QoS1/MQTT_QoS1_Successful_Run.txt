@@ -1,0 +1,17 @@
+MQTT QoS 1 RTT Deneyi
+
+===== RESULTS =====
+Messages Attempted: 100
+Replies Received: 100
+Average RTT: 339.34 ms
+Minimum RTT: 105 ms
+Maximum RTT: 3085 ms
+
+Kaydedilen son mesajlar:
+Message: 98 | RTT: 350 ms
+Message: 99 | RTT: 234 ms
+Message: 100 | RTT: 286 ms
+
+Not: Bu dosya deney sırasında kaydedilen sonuçlardan
+hazırlanmıştır. 100 mesajın tamamına ait ayrı RTT
+değerleri mevcut değildir.

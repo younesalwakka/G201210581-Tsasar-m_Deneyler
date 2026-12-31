@@ -1,0 +1,17 @@
+HTTP Deneyi
+
+Bu deneyde ESP8266 NodeMCU ile bilgisayarda çalışan Python HTTP sunucusu arasında haberleşme yapıldı.
+
+ESP8266, HTTP GET istekleri gönderdi. Her istek için cevap süresi (RTT) millis() kullanılarak ölçüldü.
+
+Toplam 30 istek gönderildi ve 30 isteğin tamamına HTTP 200 cevabı alındı.
+
+Sonuçlar:
+Başarılı istek: 30/30
+Ortalama RTT: 548.70 ms
+Minimum RTT: 26 ms
+Maksimum RTT: 3111 ms
+
+Her isteğin ayrı RTT değeri HTTP_Serial_Monitor.txt ve HTTP_RTT_Results.csv dosyalarında bulunmaktadır.
+
+Not: Bu dosyadaki değerler deney sırasında kaydedilen çıktılardan alınmıştır.

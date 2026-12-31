@@ -1,0 +1,22 @@
+Connecting to WiFi..............
+WiFi Connected!
+ESP8266 IP: 172.20.10.7
+Sleep Mode: LIGHT_SLEEP
+MQTT Connected!
+Starting RTT Test...
+Message: 1 | RTT: 149 ms
+Message: 2 | RTT: 102 ms
+Message: 3 | RTT: 142 ms
+Message: 4 | RTT: 112 ms
+Message: 5 | TIMEOUT | Publish: OK
+Message: 6 | TIMEOUT | Publish: OK
+Message: 7 | TIMEOUT | Publish: OK
+MQTT Disconnected!
+WiFi Status: 3
+MQTT Last Error: 0
+===== RESULTS =====
+Messages Attempted: 7
+Replies Received: 4
+Average RTT: 126.25 ms
+Minimum RTT: 102 ms
+Maximum RTT: 149 ms

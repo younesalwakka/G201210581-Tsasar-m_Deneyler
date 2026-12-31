@@ -1,0 +1,160 @@
+Wi-Fi RSSI - Ham Deney Sonuclari
+Deney Tarihi: 31.12.2026
+
+Bu deneyde ESP8266 NodeMCU kullanilarak farkli
+mesafelerde Wi-Fi sinyal gucu (RSSI) olculdu.
+Her denemede 20 olcum yapildi.
+
+========================================
+1 METRE - DENEME 1
+========================================
+WiFi Connected!
+Measurement 1 | RSSI: -57 dBm
+Measurement 2 | RSSI: -59 dBm
+Measurement 3 | RSSI: -61 dBm
+Measurement 4 | RSSI: -61 dBm
+Measurement 5 | RSSI: -61 dBm
+Measurement 6 | RSSI: -61 dBm
+Measurement 7 | RSSI: -61 dBm
+Measurement 8 | RSSI: -61 dBm
+Measurement 9 | RSSI: -61 dBm
+Measurement 10 | RSSI: -61 dBm
+Measurement 11 | RSSI: -61 dBm
+Measurement 12 | RSSI: -60 dBm
+Measurement 13 | RSSI: -60 dBm
+Measurement 14 | RSSI: -60 dBm
+Measurement 15 | RSSI: -60 dBm
+Measurement 16 | RSSI: -60 dBm
+Measurement 17 | RSSI: -60 dBm
+Measurement 18 | RSSI: -60 dBm
+Measurement 19 | RSSI: -60 dBm
+Measurement 20 | RSSI: -61 dBm
+===== RESULTS =====
+Average RSSI: -60.30 dBm
+
+========================================
+3 METRE - DENEME 1
+========================================
+WiFi Connected!
+Measurement 1 | RSSI: -70 dBm
+Measurement 2 | RSSI: -71 dBm
+Measurement 3 | RSSI: -71 dBm
+Measurement 4 | RSSI: -72 dBm
+Measurement 5 | RSSI: -71 dBm
+Measurement 6 | RSSI: -70 dBm
+Measurement 7 | RSSI: -72 dBm
+Measurement 8 | RSSI: -69 dBm
+Measurement 9 | RSSI: -69 dBm
+Measurement 10 | RSSI: -72 dBm
+Measurement 11 | RSSI: -77 dBm
+Measurement 12 | RSSI: -76 dBm
+Measurement 13 | RSSI: -74 dBm
+Measurement 14 | RSSI: -72 dBm
+Measurement 15 | RSSI: -71 dBm
+Measurement 16 | RSSI: -72 dBm
+Measurement 17 | RSSI: -73 dBm
+Measurement 18 | RSSI: -73 dBm
+Measurement 19 | RSSI: -74 dBm
+Measurement 20 | RSSI: -74 dBm
+===== RESULTS =====
+Average RSSI: -72.15 dBm
+
+========================================
+5 METRE - DENEME 1
+========================================
+WiFi Connected!
+Measurement 1 | RSSI: -66 dBm
+Measurement 2 | RSSI: -69 dBm
+Measurement 3 | RSSI: -68 dBm
+Measurement 4 | RSSI: -68 dBm
+Measurement 5 | RSSI: -68 dBm
+Measurement 6 | RSSI: -68 dBm
+Measurement 7 | RSSI: -67 dBm
+Measurement 8 | RSSI: -67 dBm
+Measurement 9 | RSSI: -67 dBm
+Measurement 10 | RSSI: -67 dBm
+Measurement 11 | RSSI: -67 dBm
+Measurement 12 | RSSI: -67 dBm
+Measurement 13 | RSSI: -68 dBm
+Measurement 14 | RSSI: -69 dBm
+Measurement 15 | RSSI: -68 dBm
+Measurement 16 | RSSI: -69 dBm
+Measurement 17 | RSSI: -69 dBm
+Measurement 18 | RSSI: -69 dBm
+Measurement 19 | RSSI: -68 dBm
+Measurement 20 | RSSI: -69 dBm
+===== RESULTS =====
+Average RSSI: -67.90 dBm
+
+========================================
+5 METRE - DENEME 2
+========================================
+WiFi Connected!
+Measurement 1 | RSSI: -68 dBm
+Measurement 2 | RSSI: -69 dBm
+Measurement 3 | RSSI: -72 dBm
+Measurement 4 | RSSI: -71 dBm
+Measurement 5 | RSSI: -69 dBm
+Measurement 6 | RSSI: -69 dBm
+Measurement 7 | RSSI: -69 dBm
+Measurement 8 | RSSI: -69 dBm
+Measurement 9 | RSSI: -69 dBm
+Measurement 10 | RSSI: -69 dBm
+Measurement 11 | RSSI: -69 dBm
+Measurement 12 | RSSI: -69 dBm
+Measurement 13 | RSSI: -67 dBm
+Measurement 14 | RSSI: -69 dBm
+Measurement 15 | RSSI: -70 dBm
+Measurement 16 | RSSI: -70 dBm
+Measurement 17 | RSSI: -70 dBm
+Measurement 18 | RSSI: -70 dBm
+Measurement 19 | RSSI: -69 dBm
+Measurement 20 | RSSI: -69 dBm
+===== RESULTS =====
+Average RSSI: -69.30 dBm
+
+========================================
+5 METRE - DENEME 3
+========================================
+WiFi Connected!
+Measurement 1 | RSSI: -68 dBm
+Measurement 2 | RSSI: -71 dBm
+Measurement 3 | RSSI: -72 dBm
+Measurement 4 | RSSI: -72 dBm
+Measurement 5 | RSSI: -72 dBm
+Measurement 6 | RSSI: -73 dBm
+Measurement 7 | RSSI: -74 dBm
+Measurement 8 | RSSI: -76 dBm
+Measurement 9 | RSSI: -73 dBm
+Measurement 10 | RSSI: -71 dBm
+Measurement 11 | RSSI: -72 dBm
+Measurement 12 | RSSI: -75 dBm
+Measurement 13 | RSSI: -74 dBm
+Measurement 14 | RSSI: -73 dBm
+Measurement 15 | RSSI: -73 dBm
+Measurement 16 | RSSI: -73 dBm
+Measurement 17 | RSSI: -72 dBm
+Measurement 18 | RSSI: -72 dBm
+Measurement 19 | RSSI: -72 dBm
+Measurement 20 | RSSI: -72 dBm
+===== RESULTS =====
+Average RSSI: -72.50 dBm
+
+========================================
+DENEY OZETI
+========================================
+1 Metre - Deneme 1: -60.30 dBm
+3 Metre - Deneme 1: -72.15 dBm
+5 Metre - Deneme 1: -67.90 dBm
+5 Metre - Deneme 2: -69.30 dBm
+5 Metre - Deneme 3: -72.50 dBm
+
+Toplam Deneme Sayisi: 5
+Her Denemedeki Olcum Sayisi: 20
+Toplam Olcum Sayisi: 100
+
+Not: Bu dosyada 31.12.2026 tarihinde yapilan
+deneylerin kaydedilen olcumleri bulunmaktadir.
+5 metre mesafesindeki deney 3 kez tekrarlanmistir.
+Onceki tarihlerde yapilan deneyler bu dosyaya
+dahil edilmemistir.

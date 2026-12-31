@@ -1,0 +1,28 @@
+MQTT QoS 0 RTT Deneyi
+
+Bu deneyde ESP8266 NodeMCU ile bilgisayarda çalışan
+Mosquitto MQTT Broker ve Python echo uygulaması
+arasında haberleşme yapıldı.
+
+ESP8266, QoS 0 ile mesaj gönderdi. Python uygulaması
+gelen mesaja cevap verdi. ESP8266, mesajın gönderilmesi
+ile cevabın alınması arasındaki süreyi (RTT) millis()
+fonksiyonuyla ölçtü.
+
+Deney sırasında 100 mesaj gönderildi ve 100 cevap alındı.
+
+Deney Sonuçları:
+Messages Attempted: 100
+Replies Received: 100
+Average RTT: 198.79 ms
+Minimum RTT: 53 ms
+Maximum RTT: 2954 ms
+
+Mesajların ayrı ayrı RTT değerleri
+MQTT_QoS0_RTT_Results.csv dosyasında bulunmaktadır.
+
+Arduino Serial Monitor çıktıları
+MQTT_QoS0_Serial_Monitor.txt dosyasında bulunmaktadır.
+
+Not: Bu sonuçlar MQTT QoS 0 echo RTT deneyine aittir.
+Mesaj sayısı, deneyin kaç kez çalıştırıldığı anlamına gelmez.
